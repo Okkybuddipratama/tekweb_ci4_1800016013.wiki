@@ -162,3 +162,6 @@ Fungsi get() berguna untuk melakukan query ke tabel user berdasarkan username ya
 
 
 <img width="764" alt="29" src="https://user-images.githubusercontent.com/62320636/86614990-0671fd00-bfde-11ea-8b48-d47e7e3e02f9.PNG">
+
+
+**Terima Kasih,Semoga Bermanfaat 👍** 
